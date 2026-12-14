@@ -1,0 +1,18 @@
+notes.txt
+# Compiled game & object files
+*.exe
+*.o
+*.obj
+*.dll
+build/
+bin/
+
+# Local VS Code & editor paths
+.vscode/
+
+# Personal build scripts (remove this line if using portable scripts)
+*.ps1
+
+# Windows OS clutter
+Thumbs.db
+Desktop.ini
