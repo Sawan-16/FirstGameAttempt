@@ -7,3 +7,9 @@
 #include <cstring>
 #include <chrono>
 #include <unordered_map>
+#include <nlohmann/json.hpp>
+#include <fstream>
+
+
+
+using json = nlohmann::json;

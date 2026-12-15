@@ -2,6 +2,8 @@
 #include "resourcesmanager.hpp"
 #include "sprites.hpp"
 
+// later I will have player class, npc class and emney class etc inhert from here 
+
 class entity
 {
     protected:

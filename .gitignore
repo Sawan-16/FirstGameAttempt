@@ -1,9 +1,15 @@
 notes.txt
+camera.cpp
+task.json
+settings.json
+launch.json
+c_cpp_properties.json
 # Compiled game & object files
 *.exe
 *.o
 *.obj
 *.dll
+*.gif
 build/
 bin/
 

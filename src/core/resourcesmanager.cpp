@@ -3,9 +3,16 @@
 #include "raylib.h"
 
 
-void ResourceManager::load_tex(std::string path)
+void ResourceManager::load_tex(std::string path, int textureID)
 {
-    texture_container[path] = LoadTexture(path.c_str());
+    if(isTexLoaded(textureID))
+    {
+        return;
+    }
+    else
+    {
+        texture_container[textureID] = LoadTexture(path.c_str());
+    }
 }
 
 void ResourceManager::unloadtex()
@@ -13,7 +20,29 @@ void ResourceManager::unloadtex()
     for (const auto& [name, tex] : texture_container) {
         UnloadTexture(tex);
     }
-
 }
-void loadImage(Image* img);
-void unloadImg();
+bool ResourceManager::isTexLoaded(int textureId)
+{
+    return (texture_container.contains(textureId));
+}
+bool ResourceManager::isImgLoaded(int ImgID)
+{
+    return(Image_container.contains(ImgID));
+}
+void ResourceManager::loadimage(const std::string& path, int ImgID)
+{
+    if(isImgLoaded(ImgID))
+    {
+        return;
+    }else
+    {
+        Image_container[ImgID] = LoadImage(path.c_str());
+    }
+}
+void ResourceManager::unloadimg()
+{
+    for(const auto& [id,image] : Image_container)
+    {
+        UnloadImage(image);
+    }
+}

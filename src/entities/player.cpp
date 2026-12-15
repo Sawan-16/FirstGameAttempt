@@ -26,8 +26,8 @@ void player::set_player_position(Vector2 vec)
 }
 void player::update( float delta )
 {
-    m_movement.update(&m_transform, GI::get().get_state() , delta ,m_collision_map);
-    m_sprites.sprites::update(m_transform , delta );
+    m_movement.update(&m_transform, GI::get().get_state() , delta ,m_collision_map);  // movement and collision
+    m_sprites.sprites::update(m_transform , delta );  // updates the animation 
 }
 void player::set_collision_map(const collision* _collision)
 {

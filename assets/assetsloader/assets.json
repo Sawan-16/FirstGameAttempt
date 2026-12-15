@@ -1,0 +1,22 @@
+
+{
+    "assets" : 
+    [
+        {
+            "ID" : 0,
+            "name" : "grass1",
+            "path" : "grass-tile-1.png",
+            "collision ID" : 0
+        },
+        {
+            "ID" : 1,
+            "name" : "grass2",
+            "path" : "grass-tile-2.png"
+        },
+        {
+            "ID" : 2,
+            "name" : "pavement",
+            "path" : "x"
+        }
+    ]
+}
