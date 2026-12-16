@@ -14,7 +14,14 @@ void ResourceManager::load_tex(std::string path, int textureID)
         texture_container[textureID] = LoadTexture(path.c_str());
     }
 }
-
+Texture2D ResourceManager::get_tex(const int id)
+{
+    return texture_container[id];
+}
+Image ResourceManager::get_img(const int id)
+{
+    return Image_container[id];
+}
 void ResourceManager::unloadtex()
 {
     for (const auto& [name, tex] : texture_container) {
@@ -46,3 +53,9 @@ void ResourceManager::unloadimg()
         UnloadImage(image);
     }
 }
+ResourceManager::~ResourceManager()
+{
+    unloadtex();
+    unloadimg();
+}
+

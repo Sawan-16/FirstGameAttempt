@@ -5,13 +5,13 @@
         {
             "ID" : 0,
             "name" : "grass1",
-            "path" : "grass-tile-1.png",
-            "collision ID" : 0
+            "path" : "grass-tile-2.png",
+            "collisionID" : 0
         },
         {
             "ID" : 1,
             "name" : "grass2",
-            "path" : "grass-tile-2.png"
+            "path" : "grass-tile-3.png"
         },
         {
             "ID" : 2,

@@ -4,7 +4,6 @@
 #include <cstdint>
 
 //#include <unordered_map>
-
 namespace GameConfig
 {
     //map
@@ -12,8 +11,8 @@ namespace GameConfig
     constexpr int BASE_W = 800;
 
     //tile based map
-    constexpr int tilex = 60;
-    constexpr int tiley = 60;
+    constexpr int tilex = 120;
+    constexpr int tiley = 120;
     constexpr int defaultTile = 0;
 
     //collsion
@@ -26,6 +25,13 @@ namespace GameConfig
 
     //camera settings 
     constexpr float EDITORCAMZOOM = 0.5f;
+
+    // collision ids 
+    constexpr uint8_t cm3 = 1;
+
+    // texture ID
+    constexpr uint8_t mp3 = 1;
+    constexpr uint8_t hero = 2;
 
 }
 
@@ -41,10 +47,13 @@ public:
     ResourceManager (const ResourceManager&) = delete;  // deleting the copy constructor
     void load_tex(std::string path, int textureID);
     bool isTexLoaded(int textureID);
+    Texture2D get_tex(int id);
+    Image get_img(int id);
     void unloadtex();
     void loadimage(const std::string& path, int ImgID);
     void unloadimg();
     bool isImgLoaded(int ImgID);
+    ~ResourceManager();
 
 
 private:
